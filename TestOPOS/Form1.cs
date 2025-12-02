@@ -65,6 +65,8 @@ namespace TestOPOS
             posPrinter.PrintNormal(station, "ESC|cA\x1B|uChttps://nashindia.com/solutions/\n");//center
             posPrinter.PrintNormal(station, "ESC|cA\x1B|iCGo to Contact US..\n");//center
             posPrinter.PrintNormal(station, "\n\n");
+            posPrinter.PrintNormal(station, "\n\n");
+            posPrinter.PrintNormal(station, "\n\n");
 
             // Header
             posPrinter.PrintNormal(station, "Product          Weight   Rate    Amount\n\n");
